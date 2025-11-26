@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Imperials Bright Limited</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="container header-flex">
+            <h1>Imperials Bright Limited</h1>
+            <nav>
+                <a href="#services">Services</a>
+                <a href="#materials">Materials</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+        <p class="location">Subukia, Nakuru County, Kenya — along Nakuru-Nyahururu Road</p>
+    </header>
+
+    <section id="hero">
+        <div class="container">
+            <h2>Reliable Construction & Building Materials</h2>
+            <p>From visionary construction to quality materials, we build and supply with excellence across Subukia and
+                Nakuru County.</p>
+            <a href="#contact" class="btn">Request a Quote</a>
+        </div>
+    </section>
+
+    <section id="services" class="container">
+        <h2>Our Services</h2>
+        <ul class="grid">
+            <li><a href="#residential-projects">
+                    <h3>Residential Construction</h3>
+                    <p>Custom homes, renovations, and residential buildings built to high standards.</p>
+                </a></li>
+            <li><a href="#commercial-projects">
+                    <h3>Commercial Projects</h3>
+                    <p>Shops, schools, offices — expert planning and execution for every project.</p>
+                </a></li>
+            <li><a href="#site-management-projects">
+                    <h3>Site Management</h3>
+                    <p>Project oversight, labor management, and full site supervision.</p>
+                </a></li>
+        </ul>
+
+    </section>
+
+    <section id="residential-projects" class="container projects-section">
+        <h2>Residential Construction Projects</h2>
+        <div class="gallery">
+            <img src="images/sun&shield2.png" alt="Residential Project 1">
+            <img src="images/naivasha.png" alt="Residential Project 2">
+            <img src="images/complete.png" alt="Residential Project 2">
+            <img src="images/inprogress2.png" alt="Residential Project 2">
+           
+            <!-- Add more images -->
+        </div>
+    </section>
+
+    <section id="commercial-projects" class="container projects-section" style="display:none;">
+        <h2>Commercial Projects</h2>
+        <div class="gallery">
+            <img src="images/roofing.png" alt="Commercial Project 1">
+            <img src="images/tbeams.png" alt="Commercial Project 2">
+            <img src="images/door.png" alt="Commercial Project 2">
+             <img src="images/shutter.png" alt="Residential Project 1">
+              <img src="images/sun&shield.png" alt="Residential Project 1">
+        </div>
+    </section>
+
+    <section id="site-management-projects" class="container projects-section" style="display:none;">
+        <h2>Site Management Projects</h2>
+        <div class="gallery">
+            <img src="images/sand.png" alt="Site Management Project 1">
+            <img src="images/image.png" alt="Site Management Project 2">
+            <img src="images/shutter2.png" alt="Site Management Project 2">
+        </div>
+    </section>
+
+
+    <section id="materials" class="container">
+        <h2>Construction Materials</h2>
+        <ul class="grid">
+            <li><strong>Sand & Ballast</strong><br>High-quality sand and ballast for all foundations.</li>
+            <li><strong>Cement</strong><br>Certified brands for strong, lasting structures.</li>
+            <li><strong>Bricks & Stones</strong><br>Durable, locally sourced masonry materials.</li>
+            <li><strong>Steel & Iron</strong><br>Rods, mesh, beams for reinforcement and framework.</li>
+        </ul>
+    </section>
+
+    <section id="projects" class="container">
+        <h2>Project Gallery</h2>
+        <div class="gallery">
+            <img src="https://via.placeholder.com/220x140?text=Project+1" alt="Completed project 1">
+            <img src="https://via.placeholder.com/220x140?text=Project+2" alt="Completed project 2">
+            <img src="https://via.placeholder.com/220x140?text=Project+3" alt="Completed project 3">
+            <img src="https://via.placeholder.com/220x140?text=Project+4" alt="Completed project 4">
+        </div>
+    </section>
+
+    <section id="contact" class="container">
+        <h2>Contact Us</h2>
+        <form id="contactForm" novalidate>
+            <div>
+                <label for="name">Name</label>
+                <input type="text" id="name" required>
+            </div>
+            <div>
+                <label for="email">Email</label>
+                <input type="email" id="email" required>
+            </div>
+            <div>
+                <label for="message">Message</label>
+                <textarea id="message" required></textarea>
+            </div>
+            <button type="submit" class="btn">Send Message</button>
+            <div id="formMsg"></div>
+        </form>
+        <p class="contact-details">
+            Phone: +254 724 398 556, +254 736 523 000, +254 735 848 969<br>
+            Email: <a href="mailto:imperialsbright@gmail.com">imperialsbright@gmail.com</a><br>
+            WhatsApp: <a href="https://wa.me/254724398556">Chat on WhatsApp</a>
+        </p>
+        <div id="map">
+
+            <iframe
+                src="https://maps.google.com/maps?q=Subukia,%20Nakuru%20County,%20Kenya&t=&z=13&ie=UTF8&iwloc=&output=embed"
+                width="750" height="550" frameborder="0" style="border:0;" allowfullscreen></iframe>
+        </div>
+    </section>
+
+    <footer>
+        &copy; 2025 Imperials Bright Limited. All rights reserved.
+    </footer>
+    <script src="index.js"></script>
+</body>
+
+</html>
